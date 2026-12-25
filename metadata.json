@@ -1,0 +1,8 @@
+{
+  "name": "REKO",
+  "description": "تطبيق لتعلم الإنجليزية وتطوير النطق والطلاقة بتقنية التظليل الصوتي (Shadowing) بواجهة عربية كاملة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
